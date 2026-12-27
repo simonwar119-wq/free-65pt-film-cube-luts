@@ -73,6 +73,7 @@ Post-processing is great, but seeing the final film palette **before** you press
 Need the entire library (all **25 Photo Film LUTs** including `N-Neon / Neon 32`, `35-Street`, `D-Film / Terra 23`, `V-Cine / Dye 58`, `R-Film / Analog 28`, plus **4 Cinema Video LUTs** including native 10-bit `Apple Log` `I-Log`, `Super 8`, `N-Cine`, and `HK-87`) with full commercial grading rights?
 
 - Explore all 29 looks & desktop pack info: **https://ilutcam.com/?ref=github**
+- Chinese Creator Page / 爱发电中文主页（桌面 29 款专业版）：**https://afdian.com/a/ilutcam**
 - Get the iPhone app (all 29 looks built in): **https://apps.apple.com/app/apple-store/id6840242159?pt=129029796&ct=site&mt=8**
 
 ---
